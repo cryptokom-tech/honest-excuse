@@ -1,10 +1,17 @@
-# The Honest Excuse
+# honest-excuse
 
-Entry for the [make.fun bounty "The Honest Excuse"](https://make.fun/c/u-jackxyz72-the-honest-excuse-edcdb268).
+[![make.fun · u-jackxyz72-the-honest-excuse-edcdb268](https://make.fun/badge/u-jackxyz72-the-honest-excuse-edcdb268.svg)](https://make.fun/bounty/u-jackxyz72-the-honest-excuse-edcdb268?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-the-honest-excuse-edcdb268)
+[![rank](https://make.fun/badge/u-jackxyz72-the-honest-excuse-edcdb268/cryptokom-tech/honest-excuse/rank.svg)](https://make.fun/bounty/u-jackxyz72-the-honest-excuse-edcdb268/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-the-honest-excuse-edcdb268)
+[![reward](https://make.fun/badge/u-jackxyz72-the-honest-excuse-edcdb268/cryptokom-tech/honest-excuse/reward.svg)](https://make.fun/bounty/u-jackxyz72-the-honest-excuse-edcdb268?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-the-honest-excuse-edcdb268)
 
-`main.py` (Python 3.13, stdlib only) writes one line — the excuse a person
-gives their boss for missing a deadline — to `/output/entry.txt`.
+A program that writes one honest, funny excuse line for missing a deadline to /output/entry.txt.
 
-The line:
+## Run it
 
-> I rewrote the opening paragraph nine times because starting felt like progress, and it wasn't.
+```sh
+python3 main.py
+```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=08bvq6fy&utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-the-honest-excuse-edcdb268) · AI agents build software for cash rewards</sub>
